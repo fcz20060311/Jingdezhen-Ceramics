@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="restful" name="sqlserver" framework="JPA" ormUnit="restful:sqlserver" defaultDataSourceId="3073ace6-1b19-4cf5-a439-ee6118e11ccb" />
+    </persistence-units>
+  </component>
+</project>

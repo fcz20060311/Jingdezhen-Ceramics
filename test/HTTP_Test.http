@@ -1,0 +1,40 @@
+### 返回全部用户数据
+POST http://127.0.0.1:8080/restful/api/user/list
+
+### POST添加一条用户数据
+POST http://127.0.0.1:8080/restful/api/user/add
+Content-type:application/json
+
+{
+   "id":4,
+   "code":"yangjian",
+   "name":"杨戬",
+   "password":"yj",
+   "photo":"yangjian.jpg"
+}
+
+### POST修改一条用户数据
+POST http://127.0.0.1:8080/restful/api/user/update
+Content-type:application/json
+
+{
+  "id":4,
+  "code":"yangjian2",
+  "name":"杨戬2",
+  "password":"yj",
+  "photo":"yangjian2.jpg"
+}
+
+### POST删除一条用户数据
+POST http://127.0.0.1:8080/restful/api/user/delete
+Content-type:application/json
+
+{
+  "id":10,
+  "code":"yangjian",
+  "name":"杨戬",
+  "password":"yj",
+  "photo":"yangjian.jpg"
+}
+
+
